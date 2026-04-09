@@ -5,7 +5,7 @@
         "url": "https://github.com/seven-io/botbuilder-adapter/issues"
     },
     "dependencies": {
-        "botbuilder": "^4.20.0",
+        "botbuilder": "^4.23.3",
         "botkit": "^4.15.0",
         "node-fetch": "^2.6.13",
         "sms77-client": "^2.26.0"
